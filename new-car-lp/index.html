@@ -1,0 +1,450 @@
+<!-- ===== The Capital Law Firm | Car Accidents LP | paste into a WordPress Custom HTML block (full-width / blank page template) ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>#cf-lp{
+    --navy:#0E1B2E; --navy-2:#162944; --navy-3:#1E3557;
+    --tan:#C6A374; --tan-2:#E7D6BC; --cream:#F8F4EE;
+    --ink:#1B2430; --muted:#5B6675; --line:#E4E0D8; --white:#fff;
+    --red:#B4412F; --green:#2F7D5B;
+    --radius:14px; --shadow:0 10px 30px rgba(14,27,46,.12);
+  }#cf-lp, #cf-lp *{box-sizing:border-box;margin:0;padding:0}#cf-lp{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}#cf-lp h1, #cf-lp h2, #cf-lp h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;color:var(--navy)}#cf-lp h1{font-size:clamp(2rem,4.6vw,3.2rem)}#cf-lp h2{font-size:clamp(1.65rem,3.4vw,2.4rem);margin-bottom:.6rem}#cf-lp h3{font-size:1.2rem;margin-bottom:.35rem}#cf-lp a{color:inherit}#cf-lp .wrap{max-width:1160px;margin:0 auto;padding:0 20px}#cf-lp .eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--tan)}#cf-lp .lede{color:var(--muted);font-size:1.08rem;max-width:760px}#cf-lp section{padding:72px 0}#cf-lp .center{text-align:center}#cf-lp .center .lede{margin:0 auto}#cf-lp .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-weight:700;border-radius:999px;padding:16px 28px;text-decoration:none;border:0;cursor:pointer;font-size:1.02rem;transition:transform .15s}#cf-lp .btn:hover{transform:translateY(-1px)}#cf-lp .btn-tan{background:var(--tan);color:var(--navy)}#cf-lp .btn-green{background:#4CD43C;color:#0B2A10;box-shadow:0 8px 20px rgba(76,212,60,.3)}#cf-lp .mini-chips{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 22px}#cf-lp .mini-chips span{font-size:.82rem;font-weight:600;color:var(--tan-2);border:1px solid rgba(198,163,116,.45);padding:5px 12px;border-radius:999px}#cf-lp /* insurer band */
+  .insurers{background:radial-gradient(ellipse at top,#1E3557 0%,var(--navy) 65%);color:#fff;padding:76px 0;position:relative;overflow:hidden}#cf-lp .insurers h2{color:#fff}#cf-lp .insurers h2 em{font-style:normal;color:var(--tan)}#cf-lp .insurers .lede{color:#C9D3E0}#cf-lp .ins-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:34px 0 26px}#cf-lp .ins{background:rgba(255,255,255,.05);border:1px solid rgba(198,163,116,.28);border-radius:12px;height:78px;display:grid;place-items:center;font-family:"Playfair Display",serif;font-weight:700;font-size:1.05rem;color:#fff;letter-spacing:.02em;text-align:center;padding:6px;transition:.2s}#cf-lp .ins:hover{border-color:var(--tan);background:rgba(198,163,116,.1)}#cf-lp .ins.more{color:var(--tan);font-family:Inter;font-size:.88rem;font-weight:700}#cf-lp .ins-points{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:30px}#cf-lp .ins-points div{border-left:3px solid var(--tan);padding:4px 0 4px 14px;color:#DCE3EC;font-size:.95rem}#cf-lp .ins-points b{display:block;color:#fff;font-size:1.02rem}#cf-lp .insurers .note{color:#8C9AAD}#cf-lp /* phone videos */
+  .phones{display:flex;gap:18px;overflow-x:auto;padding:8px 4px 18px;margin-top:28px;scroll-snap-type:x mandatory;justify-content:center}#cf-lp .phone{flex:0 0 200px;scroll-snap-align:center;background:#0B0F16;border-radius:34px;padding:10px;box-shadow:0 18px 40px rgba(14,27,46,.28),inset 0 0 0 2px #2A3240;position:relative}#cf-lp .phone:before{content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);width:62px;height:16px;background:#0B0F16;border-radius:0 0 12px 12px;z-index:2}#cf-lp .phone .screen{border-radius:26px;overflow:hidden;aspect-ratio:9/16;background:#000}#cf-lp .phone iframe{width:100%;height:100%;border:0;display:block}#cf-lp .phone figcaption{color:var(--navy);font-weight:700;font-size:.85rem;text-align:center;margin-top:12px}#cf-lp .t{border-left:4px solid var(--tan)}#cf-lp .t p{font-style:italic}
+  @media (max-width:960px){#cf-lp .ins-grid{grid-template-columns:repeat(2,1fr)}#cf-lp .ins-points{grid-template-columns:1fr}#cf-lp .phones{justify-content:flex-start}}#cf-lp .btn-navy{background:var(--navy);color:#fff}#cf-lp .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}#cf-lp .note{font-size:.78rem;color:var(--muted)}#cf-lp /* top bar */
+  .topbar{background:var(--navy);color:var(--tan-2);font-size:.82rem;font-weight:600;text-align:center;padding:8px 12px;letter-spacing:.04em}#cf-lp .topbar span{margin:0 10px;white-space:nowrap}#cf-lp header.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}#cf-lp header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}#cf-lp .logo{font-family:"Playfair Display",serif;font-weight:700;font-size:1.2rem;color:var(--navy);letter-spacing:.02em}#cf-lp .logo small{display:block;font-family:Inter;font-size:.68rem;letter-spacing:.16em;color:var(--tan);font-weight:700}#cf-lp .nav-call{display:flex;align-items:center;gap:14px}#cf-lp .nav-call .label{font-size:.78rem;color:var(--muted);text-align:right;line-height:1.2}#cf-lp .nav-call .label b{display:block;color:var(--navy);font-size:1.1rem}#cf-lp /* hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-3) 100%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}#cf-lp .hero:after{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(198,163,116,.22),transparent 70%)}#cf-lp .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start;position:relative;z-index:1}#cf-lp .hero h1{color:#fff}#cf-lp .hero h1 em{font-style:normal;color:var(--tan)}#cf-lp .hero .sub{font-size:1.15rem;color:#D9E1EC;margin:16px 0 22px;max-width:620px}#cf-lp .checks{list-style:none;display:grid;gap:10px;margin-bottom:26px}#cf-lp .checks li{position:relative;padding-left:36px;color:#D9E1EC}#cf-lp .checks li b{color:#fff}#cf-lp .checks li:before{content:"✓";position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--tan);color:var(--navy);font-weight:800;font-size:.8rem;display:grid;place-items:center}#cf-lp .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}#cf-lp .trust-row{display:flex;flex-wrap:wrap;gap:22px;color:#C9D3E0;font-size:.9rem}#cf-lp .trust-row b{color:#fff}#cf-lp .stars{color:var(--tan);letter-spacing:2px}#cf-lp /* form */
+  .form-card{background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:26px}#cf-lp .form-card h2{font-size:1.5rem;margin-bottom:2px}#cf-lp .form-card .sub2{color:var(--muted);font-size:.9rem;margin-bottom:16px}#cf-lp .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}#cf-lp .fgrid .full{grid-column:1/-1}#cf-lp label{font-size:.78rem;font-weight:600;color:var(--navy);display:block;margin-bottom:4px}#cf-lp input, #cf-lp select, #cf-lp textarea{width:100%;padding:12px 13px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:.95rem;background:#FCFBF9}#cf-lp input:focus, #cf-lp select:focus, #cf-lp textarea:focus{outline:none;border-color:var(--tan)}#cf-lp textarea{min-height:70px;resize:vertical}#cf-lp .consent{display:flex;gap:8px;align-items:flex-start;font-size:.7rem;color:var(--muted);margin:10px 0}#cf-lp .consent input{width:auto;margin-top:3px}#cf-lp .form-card .btn{width:100%}#cf-lp .or-call{text-align:center;font-size:.88rem;margin-top:10px;color:var(--muted)}#cf-lp .or-call a{color:var(--navy);font-weight:700}#cf-lp /* router */
+  .router{background:var(--cream);padding:56px 0}#cf-lp .router-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}#cf-lp .route{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;transition:.2s;display:flex;flex-direction:column;gap:6px}#cf-lp .route:hover{border-color:var(--tan);box-shadow:var(--shadow);transform:translateY(-2px)}#cf-lp .route .ic{font-size:1.6rem}#cf-lp .route b{color:var(--navy);font-size:1.02rem;line-height:1.3}#cf-lp .route span{color:var(--muted);font-size:.88rem}#cf-lp .route i{font-style:normal;color:var(--tan);font-weight:700;font-size:.85rem;margin-top:auto}#cf-lp /* split sections */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}#cf-lp .panel{background:var(--navy);color:#fff;border-radius:18px;padding:30px}#cf-lp .panel h3{color:var(--tan)}#cf-lp .timeline{list-style:none;display:grid;gap:16px;margin-top:14px;counter-reset:t}#cf-lp .timeline li{position:relative;padding-left:44px;color:#DCE3EC;font-size:.95rem}#cf-lp .timeline li:before{counter-increment:t;content:counter(t);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--tan);color:var(--navy);font-weight:800;display:grid;place-items:center}#cf-lp .timeline li b{color:#fff;display:block}#cf-lp .chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}#cf-lp .chips span{background:#fff;border:1px solid var(--line);padding:7px 13px;border-radius:999px;font-size:.85rem;font-weight:600;color:var(--navy)}#cf-lp .callout{border-left:4px solid var(--tan);background:var(--cream);padding:14px 16px;border-radius:0 10px 10px 0;margin:18px 0;font-size:.96rem}#cf-lp .callout b{color:var(--navy)}#cf-lp /* doctor */
+  .doctor{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}#cf-lp .symptoms{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}#cf-lp .symptoms div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:.92rem}#cf-lp .symptoms b{color:var(--navy);display:block}#cf-lp .er{background:#FBEAE6;border:1px solid #F0C9C0;color:#7A2A1D;border-radius:10px;padding:12px 14px;font-size:.88rem;margin-top:10px}#cf-lp /* risks */
+  .risks{background:var(--navy);color:#fff}#cf-lp .risks h2{color:#fff}#cf-lp .risks .lede{color:#C9D3E0}#cf-lp .risk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}#cf-lp .risk{background:var(--navy-2);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:22px}#cf-lp .risk .tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);background:var(--tan);padding:3px 9px;border-radius:999px;margin-bottom:10px}#cf-lp .risk h3{color:#fff;font-size:1.1rem}#cf-lp .risk p{color:#C9D3E0;font-size:.93rem}#cf-lp .risk .fix{margin-top:10px;font-size:.88rem;color:var(--tan-2)}#cf-lp .risk .fix b{color:var(--tan)}#cf-lp /* objections */
+  .obj-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}#cf-lp .obj{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff}#cf-lp .obj .q{font-family:"Playfair Display",serif;font-size:1.15rem;color:var(--navy);margin-bottom:8px}#cf-lp .obj .q:before{content:"“";color:var(--tan);font-size:1.6rem;line-height:0;vertical-align:-.35em;margin-right:4px}#cf-lp .obj p{color:var(--muted);font-size:.95rem}#cf-lp .obj p b{color:var(--ink)}#cf-lp /* stats */
+  .stats{background:var(--cream);padding:40px 0}#cf-lp .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}#cf-lp .stat b{display:block;font-family:"Playfair Display",serif;font-size:2rem;color:var(--navy)}#cf-lp .stat span{color:var(--muted);font-size:.88rem}#cf-lp /* results */
+  .results-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:26px}#cf-lp .result{border:1px solid var(--line);border-radius:12px;padding:18px 12px;text-align:center}#cf-lp .result b{display:block;font-family:"Playfair Display",serif;font-size:1.6rem;color:var(--navy)}#cf-lp .result span{font-size:.82rem;color:var(--muted)}#cf-lp /* crash types */
+  .types{background:var(--cream)}#cf-lp .type-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}#cf-lp .type{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}#cf-lp .type h3{font-size:1.05rem}#cf-lp .type p{color:var(--muted);font-size:.9rem}#cf-lp /* testimonials */
+  .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}#cf-lp .t{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff}#cf-lp .t p{font-size:.95rem;margin:8px 0 12px}#cf-lp .t b{color:var(--navy);font-size:.9rem}#cf-lp /* why + founder */
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0 36px}#cf-lp .why{border-top:3px solid var(--tan);padding-top:14px}#cf-lp .why p{color:var(--muted);font-size:.93rem}#cf-lp .founder{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center;background:var(--cream);border-radius:18px;padding:26px}#cf-lp .photo{aspect-ratio:4/5;border-radius:12px;background:repeating-linear-gradient(45deg,#E6DED0,#E6DED0 10px,#EFE8DC 10px,#EFE8DC 20px);display:grid;place-items:center;color:var(--muted);font-size:.8rem;text-align:center;padding:10px}#cf-lp /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px;counter-reset:s}#cf-lp .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:relative}#cf-lp .step:before{counter-increment:s;content:"Step " counter(s);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--tan)}#cf-lp .step p{color:var(--muted);font-size:.93rem}#cf-lp /* faq */
+  .faq{background:var(--cream)}#cf-lp .faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;margin-top:26px}#cf-lp details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}#cf-lp details[open]{border-color:var(--tan)}#cf-lp summary{cursor:pointer;font-weight:700;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px}#cf-lp summary::-webkit-details-marker{display:none}#cf-lp summary:after{content:"+";color:var(--tan);font-size:1.3rem;line-height:1}#cf-lp details[open] summary:after{content:"–"}#cf-lp details p{margin-top:10px;color:var(--muted);font-size:.94rem}#cf-lp /* final cta */
+  .final{background:linear-gradient(135deg,var(--navy),var(--navy-3));color:#fff;text-align:center}#cf-lp .final h2{color:#fff}#cf-lp .final p{color:#C9D3E0;max-width:640px;margin:0 auto 24px}#cf-lp footer{background:#08111D;color:#93A0B2;font-size:.78rem;padding:40px 0 110px}#cf-lp footer p{margin-bottom:10px}#cf-lp footer b{color:#D5DCE6}#cf-lp .sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px;background:rgba(14,27,46,.97)}#cf-lp .sticky a{flex:1}
+
+  @media (max-width:960px){#cf-lp .hero-grid, #cf-lp .split, #cf-lp .obj-grid, #cf-lp .faq-cols, #cf-lp .founder{grid-template-columns:1fr}#cf-lp .router-grid, #cf-lp .stat-grid{grid-template-columns:1fr 1fr}#cf-lp .risk-grid, #cf-lp .type-grid, #cf-lp .t-grid, #cf-lp .why-grid, #cf-lp .steps{grid-template-columns:1fr}#cf-lp .results-grid{grid-template-columns:repeat(2,1fr)}#cf-lp .nav-call .label{display:none}#cf-lp .sticky{display:flex}#cf-lp section{padding:52px 0}
+  }
+  @media (max-width:520px){#cf-lp .fgrid{grid-template-columns:1fr}#cf-lp .symptoms{grid-template-columns:1fr}#cf-lp .topbar span:nth-child(n+4){display:none}#cf-lp .logo{font-size:1rem}#cf-lp .logo small{font-size:.6rem}#cf-lp header.nav .btn{padding:10px 16px;font-size:.9rem;white-space:nowrap}
+  }
+
+/* WordPress theme overrides */
+#cf-lp{width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);overflow-x:hidden}
+#cf-lp p,#cf-lp ul,#cf-lp ol,#cf-lp figure,#cf-lp h1,#cf-lp h2,#cf-lp h3{margin-top:0}
+#cf-lp ul,#cf-lp ol{margin-left:0}
+#cf-lp a{text-decoration:none;box-shadow:none}
+#cf-lp a:hover{text-decoration:none}
+#cf-lp h1,#cf-lp h2,#cf-lp h3{text-transform:none;letter-spacing:normal;font-weight:700}
+#cf-lp img{max-width:100%;height:auto}
+#cf-lp .photo img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+#cf-lp .phone{margin:0}
+#cf-lp button{line-height:1.2}
+#cf-lp input[type=checkbox]{width:auto}
+
+#cf-lp .pvideo{padding:64px 0;background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+#cf-lp .pv-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
+#cf-lp .pvideo h2 em{font-style:italic;color:var(--tan)}
+#cf-lp .pv-list{list-style:none;display:grid;gap:10px;margin:18px 0 24px}
+#cf-lp .pv-list li{position:relative;padding-left:30px;color:var(--ink)}
+#cf-lp .pv-list li:before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--tan);color:var(--navy);font-weight:800;font-size:.7rem;display:grid;place-items:center}
+#cf-lp .pv-phone{flex:none;width:250px;justify-self:center}
+#cf-lp .pv-phone{margin-bottom:52px}
+#cf-lp .pv-phone figcaption{position:absolute;left:-20px;right:-20px;top:100%;margin-top:14px;font-family:"Playfair Display",serif;font-weight:600;color:var(--navy)}
+@media (max-width:960px){#cf-lp .pv-grid{grid-template-columns:1fr}#cf-lp .pv-phone{order:-1}}
+html{scroll-behavior:smooth}
+body{overflow-x:clip}
+</style>
+<div id="cf-lp">
+<div class="topbar">
+  <span>AVAILABLE 24/7</span><span>•</span><span>NO WIN, NO FEE</span><span>•</span><span>SERVING ALL OF CALIFORNIA</span><span>•</span><span>HABLAMOS ESPAÑOL</span>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="logo">THE CAPITAL LAW FIRM<small>CAR ACCIDENT ATTORNEYS</small></div>
+    <div class="nav-call">
+      <div class="label">Free case review, 24/7<b>(213) 699-1838</b></div>
+      <a class="btn btn-navy" href="tel:+12136991838">📞 Call Now</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">California Car Accident Lawyers</div>
+      <h1 style="margin-top:10px">Hurt in a Car Accident That <em>Wasn't Your Fault?</em></h1>
+      <p class="sub">Talk to a car accident lawyer before you talk to the insurance adjuster. Free, 24/7.</p>
+      <ul class="checks">
+        <li><b>No win, no fee.</b>&nbsp;Free case review with a car accident attorney, any hour.</li>
+        <li><b>Need a doctor after a car accident?</b>&nbsp;We help connect you with providers who treat accident injuries.</li>
+        <li><b>Already reported it to your insurance carrier</b>&nbsp;(GEICO, Progressive, etc.)? Call us before the adjuster calls you.</li>
+        <li><b>Former insurance-defense attorneys,</b>&nbsp;now using the insurers' playbook for you.</li>
+      </ul>
+      <div class="mini-chips"><span>🇲🇽 Hablamos Español</span><span>🚗 We come to you</span><span>🔒 Confidential</span></div>
+      <div class="hero-ctas">
+        <a class="btn btn-green" href="tel:+12136991838">📞 Call (213) 699-1838</a>
+        <a class="btn btn-ghost" href="#form">Get My Free Case Review →</a>
+      </div>
+      <div class="trust-row">
+        <div><span class="stars">★★★★★</span> <b>4.9</b> from 426+ Google reviews</div>
+        <div><b>15+ years</b> fighting for clients</div>
+        <div><b>24/7</b> live intake</div>
+      </div>
+    </div>
+
+    <div class="form-card" id="form">
+      <h2>Your Recovery Starts Here</h2>
+      <p class="sub2">No win, no fee. Responses within 10 minutes, often sooner.</p>
+      <!-- FORM: this is a styled placeholder. Replace this <form> with your existing form shortcode (or map these fields to it) so leads still route to intake/HubSpot. -->
+      <form onsubmit="return false">
+        <div class="fgrid">
+          <div><label>First name</label><input placeholder="First name"></div>
+          <div><label>Last name</label><input placeholder="Last name"></div>
+          <div class="full"><label>Phone</label><input type="tel" placeholder="(555) 555-5555"></div>
+          <div class="full"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+          <div class="full"><label>Were you injured?</label>
+            <select>
+              <option>Select one</option>
+              <option>Yes (minor injuries)</option>
+              <option>Yes (severely: broken bones, hospitalized)</option>
+              <option>No</option>
+              <option>No, someone else was injured</option>
+            </select>
+          </div>
+          <div class="full"><label>Where are you in the process? <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+            <select>
+              <option>Select one</option>
+              <option>I need a doctor</option>
+              <option>I reported it to my insurance company</option>
+              <option>The other driver's insurance contacted me</option>
+              <option>I received a settlement offer</option>
+              <option>Just happened, not sure what to do</option>
+            </select>
+          </div>
+          <div class="full"><label>What happened? <span style="font-weight:400;color:var(--muted)">(optional)</span></label><textarea placeholder="A few words about the crash"></textarea></div>
+        </div>
+        <label class="consent"><input type="checkbox"> <span>By checking this box, I consent to receive calls, text messages, and emails from The Capital Law Firm at the phone number and email address provided, including marketing and informational messages and calls or texts made using automated technology or an artificial or prerecorded voice. Consent is not a condition of purchase or representation. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to cancel texts, HELP for help, or unsubscribe from emails at any time using the link in the email. See our <a href="/terms/">Terms</a> and <a href="/privacy-policy/">Privacy Policy</a>.</span></label>
+        <button class="btn btn-green">Get My Free Case Review</button>
+        <p class="or-call">Prefer to talk now? <a href="tel:+12136991838">Call (213) 699-1838</a></p>
+        <p class="note" style="margin-top:8px">Submitting this form does not create an attorney-client relationship. Do not send confidential or time-sensitive information through this form.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<div class="stats">
+  <div class="wrap stat-grid">
+    <div class="stat"><b>$250M+*</b><span>recovered for injury victims</span></div>
+    <div class="stat"><b>4.9 ★</b><span>426+ Google reviews</span></div>
+    <div class="stat"><b>15+ yrs</b><span>fighting for clients</span></div>
+    <div class="stat"><b>24/7</b><span>live intake, every day</span></div>
+  </div>
+  <p class="wrap note center" style="margin-top:12px">*Aggregate recoveries include multiple case types, co-counsel matters, and results from attorneys' prior firms. Past results do not guarantee future outcomes.</p>
+</div>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section>
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">Client stories</div><h2>Where Our Victories Speak Loudest</h2></div>
+    <p class="lede center" style="margin:0 auto">Real clients, in their own words, on what it was like to have The Capital Law Firm on their side.</p>
+    <div class="phones">
+      <figure class="phone"><div class="screen"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/8pSB9-oldsE?rel=0&playsinline=1" title="Client review" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></figure>
+      <figure class="phone"><div class="screen"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/lvFGoD4a9qU?rel=0&playsinline=1" title="Client review" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></figure>
+      <figure class="phone"><div class="screen"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/llD0rerpif4?rel=0&playsinline=1" title="Client review" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></figure>
+      <figure class="phone"><div class="screen"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/2nxkYlZ9tds?rel=0&playsinline=1" title="Client review" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></figure>
+    </div>
+    <div class="t-grid">
+      <div class="t"><span class="stars">★★★★★</span><p>"I found The Capital Law Firm doing an online search for an injury lawyer. I was rear ended in an Uber on the way to work. They got me situated quickly with very good doctors."</p><b>Justin G.</b></div>
+      <div class="t"><span class="stars">★★★★★</span><p>"If you've been injured in an accident and don't know who to go to, you NEED to hire The Capital Law Firm. You don't pay anything upfront and they fight to get you the maximum settlement possible."</p><b>Jacqueline M.</b></div>
+      <div class="t"><span class="stars">★★★★★</span><p>"After my accident I called a few different firms and they stood out — kind, understanding, fast and efficient. Highly recommend to anyone who's been in an accident."</p><b>Samantha C.</b></div>
+    </div>
+    <p class="note center" style="margin-top:12px">Testimonials reflect individual experiences and do not guarantee any outcome.</p>
+    <div class="center" style="margin-top:22px"><a class="btn btn-green" href="#form">Get Your Free Case Review →</a></div>
+  </div>
+</section>
+
+<!-- ============ PROCESS VIDEO ============ -->
+<section class="pvideo">
+  <div class="wrap pv-grid">
+    <div>
+      <div class="eyebrow">See how we fight for you</div>
+      <h2>What Actually Happens After You Call <em>The Capital Law Firm</em></h2>
+      <p class="lede">No confusing legal jargon, no runaround. Watch a real walkthrough of how our team handles your injury claim, from the first phone call to final resolution, so you know exactly what to expect before you sign anything.</p>
+      <ul class="pv-list">
+        <li>A real person answers, 24/7, in English or Spanish</li>
+        <li>We take over calls with the insurance companies</li>
+        <li>We help you get the medical care you need</li>
+        <li>You get updates, not runaround, until your case is resolved</li>
+      </ul>
+      <a class="btn btn-green" href="tel:+12136991838">📞 Call (213) 699-1838</a>
+    </div>
+    <figure class="phone pv-phone"><div class="screen"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/dO8nu2foNSs?rel=0&playsinline=1" title="How The Capital Law Firm handles your case" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>Our claim process, explained in under 60 seconds</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ INTENT ROUTER ============ -->
+<section class="router">
+  <div class="wrap center">
+    <div class="eyebrow">Start here</div>
+    <h2>Where Are You Right Now?</h2>
+    <p class="lede">Most people call us at one of these four moments. Pick yours.</p>
+    <div class="router-grid" style="text-align:left">
+      <a class="route" href="#doctor"><div class="ic">🩺</div><b>I need a doctor after my car accident</b><span>Pain, stiffness or symptoms that showed up later</span><i>See how we help →</i></a>
+      <a class="route" href="#reported"><div class="ic">📋</div><b>I already reported the accident to my insurance</b><span>GEICO, Progressive, State Farm or another carrier</span><i>What happens next →</i></a>
+      <a class="route" href="#risks"><div class="ic">📞</div><b>The other driver's insurance called me</b><span>Or sent an offer, or asked for a recorded statement</span><i>Read this first →</i></a>
+      <a class="route" href="#types"><div class="ic">🚶</div><b>I was hit by a car while crossing the street</b><span>Pedestrian, passenger, rideshare or rear-end crash</span><i>Your options →</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REPORTED TO INSURANCE ============ -->
+<section id="reported">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Already reported your accident?</div>
+      <h2>Reporting the Accident Is Step One. Protecting Your Claim Is Step Two.</h2>
+      <p class="lede">Reporting a crash to your insurance carrier, whether that's GEICO, Progressive, State Farm or another company, tells them a claim is coming. It does not protect your injury claim. Once a claim is open, the other driver's insurer starts building its side of the story.</p>
+      <div class="callout"><b>Good to know:</b> You generally need to report a crash to your own insurer as your policy requires. You generally do not have to give a recorded statement to the other driver's insurance company. Talk to a lawyer before you do.</div>
+      <p class="note">To report an accident or file a claim with an insurer, contact that insurer directly. The Capital Law Firm is a law firm and is not affiliated with any insurance company.</p>
+    </div>
+    <div class="panel">
+      <h3>What usually happens after you report a crash</h3>
+      <ol class="timeline">
+        <li><b>An adjuster calls you.</b>Often within days. They are friendly, and they work for the insurance company.</li>
+        <li><b>They ask for a recorded statement.</b>Your words can be used to argue you were partly at fault or that you weren't really hurt.</li>
+        <li><b>They ask for medical authorizations.</b>Broad releases can open your full medical history to review.</li>
+        <li><b>A quick offer arrives.</b>Sometimes before you know how serious your injuries are.</li>
+        <li><b>You sign a release.</b>Once you accept and sign, the claim is usually closed for good, even if your injuries turn out worse.</li>
+      </ol>
+      <a class="btn btn-green" style="margin-top:22px" href="tel:+12136991838">Talk to a lawyer before step 2 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSURERS BAND ============ -->
+<section class="insurers" id="insurers">
+  <div class="wrap center">
+    <div class="eyebrow">No matter who insures the other driver</div>
+    <h2>We Handle Injury Claims Involving <em>All Major Insurers</em></h2>
+    <p class="lede">Their adjusters work for the insurance company. Our attorneys used to defend insurance companies. Now that experience works for you.</p>
+    <div class="ins-grid">
+      <div class="ins">GEICO</div><div class="ins">State Farm</div><div class="ins">Progressive</div><div class="ins">Allstate</div><div class="ins">Farmers</div>
+      <div class="ins">Mercury</div><div class="ins">Liberty Mutual</div><div class="ins">Travelers</div><div class="ins">United Financial Casualty</div><div class="ins more">+ Uninsured &amp; hit-and-run drivers</div>
+    </div>
+    <div class="ins-points" style="text-align:left">
+      <div><b>We take over every insurer call</b>No more recorded statements or pressure from adjusters.</div>
+      <div><b>We find every policy that may apply</b>The other driver's, rideshare, passenger and your own UM/UIM coverage.</div>
+      <div><b>We review any offer before you sign</b>Once you sign a release, your claim is usually closed.</div>
+    </div>
+    <a class="btn btn-green" href="tel:+12136991838">📞 Talk to a lawyer before the adjuster: (213) 699-1838</a>
+    <p class="note" style="margin-top:16px">The Capital Law Firm is not affiliated with, endorsed by, or sponsored by any insurance company named on this page. Insurer names are used only to identify companies involved in our clients' claims.</p>
+  </div>
+</section>
+
+<!-- ============ DOCTOR ============ -->
+<section class="doctor" id="doctor">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Car accident doctor near you</div>
+      <h2>Need a Doctor After a Car Accident?</h2>
+      <p class="lede">Some injuries don't show up right away. Seeing a doctor promptly protects your health, and it creates the medical record your injury claim depends on. Gaps in treatment are one of the first things insurers use to reduce a claim.</p>
+      <div class="symptoms">
+        <div><b>Neck or back pain</b>Common after being rear-ended (whiplash, soft tissue)</div>
+        <div><b>Chest pain</b>Seatbelt and airbag injuries should be checked right away</div>
+        <div><b>Headaches or confusion</b>Can be signs of a head or brain injury</div>
+        <div><b>Numbness or tingling</b>Can point to nerve or spinal injury</div>
+      </div>
+      <p>We can help connect you with doctors who treat car accident injuries near you, and we keep your medical records organized for your claim.</p>
+      <div class="er"><b>Emergency?</b> Call 911 or go to the nearest emergency room. The Capital Law Firm is a law firm, not a medical provider, and does not give medical advice.</div>
+    </div>
+    <div class="panel">
+      <h3>How we help with your medical care</h3>
+      <ol class="timeline">
+        <li><b>Tell us what hurts.</b>One free call, 24/7, in English or Spanish.</li>
+        <li><b>We help connect you with care.</b>Providers who treat car accident injuries in your area.</li>
+        <li><b>We track your treatment.</b>So your records reflect the full impact of your injuries.</li>
+        <li><b>We deal with the insurers.</b>So you can focus on getting better.</li>
+      </ol>
+      <a class="btn btn-green" style="margin-top:22px" href="tel:+12136991838">📞 Get help finding a doctor</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RISKS ============ -->
+<section class="risks" id="risks">
+  <div class="wrap">
+    <div class="eyebrow">Do I really need a car accident lawyer?</div>
+    <h2>What Can Happen If You Handle the Insurance Company Alone</h2>
+    <p class="lede">Many people don't call a lawyer until something goes wrong. These are the mistakes we see most often, and most can be avoided with one free phone call.</p>
+    <div class="risk-grid">
+      <div class="risk"><span class="tag">Mistake 1</span><h3>Giving a recorded statement</h3><p>Adjusters ask questions designed to suggest you were partly at fault or not seriously hurt. California's comparative fault rules can reduce your recovery by your share of the blame.</p><div class="fix"><b>Instead:</b> Let us handle communication with the other driver's insurer.</div></div>
+      <div class="risk"><span class="tag">Mistake 2</span><h3>Taking the first offer</h3><p>Early offers often arrive before you know the full cost of your treatment, lost work or future care. Once you sign a release, you usually can't reopen the claim.</p><div class="fix"><b>Instead:</b> Have your claim reviewed before you sign anything.</div></div>
+      <div class="risk"><span class="tag">Mistake 3</span><h3>Waiting to see a doctor</h3><p>Gaps in treatment give insurers an argument that your injuries weren't caused by the crash or aren't serious.</p><div class="fix"><b>Instead:</b> Get checked promptly. We can help connect you with care.</div></div>
+      <div class="risk"><span class="tag">Mistake 4</span><h3>Missing a deadline</h3><p>California generally allows two years to file an injury lawsuit, but claims involving a city, county or transit agency usually must be filed within six months.</p><div class="fix"><b>Instead:</b> Call early so deadlines are tracked for you.</div></div>
+      <div class="risk"><span class="tag">Mistake 5</span><h3>Signing broad medical releases</h3><p>A blanket authorization can give the insurer access to your full medical history, which may be used to blame old conditions.</p><div class="fix"><b>Instead:</b> Ask a lawyer what to sign and what to limit.</div></div>
+      <div class="risk"><span class="tag">Mistake 6</span><h3>Leaving coverage on the table</h3><p>Passenger claims, rideshare policies and your own uninsured or underinsured motorist coverage can all apply. Many people never learn about them.</p><div class="fix"><b>Instead:</b> We look for every policy that may cover your losses.</div></div>
+    </div>
+    <div class="center" style="margin-top:34px"><a class="btn btn-green" href="tel:+12136991838">📞 Free case review: (213) 699-1838</a></div>
+  </div>
+</section>
+
+<!-- ============ OBJECTIONS ============ -->
+<section id="objections">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Straight answers</div>
+      <h2>"I'm Not Sure I Need a Lawyer." We Hear That Every Day.</h2>
+      <p class="lede">Here are honest answers to the questions people ask us before they call.</p>
+    </div>
+    <div class="obj-grid">
+      <div class="obj"><div class="q">I can't afford a lawyer.</div><p>You don't pay anything upfront. <b>Our fee is a percentage of what we recover, and if we don't win, you don't pay a fee.</b> You may be responsible for case costs as set out in the written fee agreement, and we'll walk you through it before you sign.</p></div>
+      <div class="obj"><div class="q">My injuries aren't that bad.</div><p>Some injuries, like whiplash and concussions, can get worse over days or weeks. <b>A free review costs nothing and can tell you whether you have a claim worth pursuing.</b> If you don't need us, we'll tell you.</p></div>
+      <div class="obj"><div class="q">The adjuster was nice and already made an offer.</div><p>Adjusters are often friendly, and they work for the insurance company. <b>Before you accept, let us review the offer against your medical bills, lost income and future care.</b> Once you sign a release, the claim is usually over.</p></div>
+      <div class="obj"><div class="q">I already reported it to GEICO and gave a statement.</div><p>That's very common, and it doesn't mean it's too late. <b>We can still step in, take over communication with the insurers, and protect your claim from here.</b></p></div>
+      <div class="obj"><div class="q">I don't want to sue anyone or go to court.</div><p>Many injury claims are resolved through negotiation with the insurance company. <b>We prepare every case as if it could go to trial, because that preparation can matter in negotiation.</b> You decide how your case moves forward.</p></div>
+      <div class="obj"><div class="q">I don't have time, or I can't get to an office.</div><p>Start with a phone call any time, day or night. <b>We can meet by phone or video, and we come to you if you can't come to us.</b> Our attorneys and staff speak Spanish.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+<section id="results">
+  <div class="wrap center">
+    <div class="eyebrow">Verified outcomes</div>
+    <h2>Results From Car, Truck and Injury Cases</h2>
+    <div class="results-grid">
+      <div class="result"><b>$14.2M</b><span>Auto accident</span></div>
+      <div class="result"><b>$3.2M</b><span>Auto accident</span></div>
+      <div class="result"><b>$2.08M</b><span>Auto accident</span></div>
+      <div class="result"><b>$1.5M</b><span>Wrongful death</span></div>
+      <div class="result"><b>$1.25M</b><span>Car accident</span></div>
+      <div class="result"><b>$1M</b><span>Truck accident</span></div>
+      <div class="result"><b>$1M</b><span>Motorcycle accident</span></div>
+      <div class="result"><b>$11M</b><span>Premises liability</span></div>
+      <div class="result"><b>$3.2M</b><span>Premises liability</span></div>
+      <div class="result"><b>$1.5M</b><span>Wrongful death</span></div>
+    </div>
+    <p class="note" style="margin-top:14px">Results depend on the facts of each case. Past results do not guarantee future outcomes.</p>
+  </div>
+</section>
+
+<!-- ============ CRASH TYPES ============ -->
+<section class="types" id="types">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Crash lawyers for every kind of collision</div>
+      <h2>What Type of Crash Were You In?</h2>
+    </div>
+    <div class="type-grid">
+      <div class="type"><h3>Rear-Ended Accidents</h3><p>Rear-ended and your neck hurts? Whiplash and soft-tissue injuries can appear days later. We document them properly.</p></div>
+      <div class="type"><h3>Hit by a Car While Crossing the Street</h3><p>Pedestrians can suffer serious injuries even in low-speed crashes. We pursue every available policy.</p></div>
+      <div class="type"><h3>Other Driver at Fault</h3><p>If the other driver caused the crash and their insurer is shifting blame, we challenge it. California law may still allow recovery if you share some fault.</p></div>
+      <div class="type"><h3>Hit by Another Driver</h3><p>Someone with Progressive, GEICO or any other insurer hit you? No matter who insures the at-fault driver, we deal with their adjuster so you don't have to.</p></div>
+      <div class="type"><h3>Paralysis, Brain and Spinal Injuries</h3><p>Catastrophic injuries like paralysis or TBI after a car accident need careful medical documentation and long-term damages planning.</p></div>
+      <div class="type"><h3>Drunk and Impaired Drivers</h3><p>Impaired-driver crashes may support punitive damages, and in some cases claims against those who served the driver.</p></div>
+      <div class="type"><h3>Hit-and-Run and Uninsured Drivers</h3><p>If the driver fled or has no insurance, your own UM/UIM coverage may apply.</p></div>
+      <div class="type"><h3>Passenger and Rideshare Injuries</h3><p>Passengers and Uber or Lyft riders may claim against more than one policy, including commercial coverage.</p></div>
+      <div class="type"><h3>Someone Totaled My Car</h3><p>Property damage usually runs on a separate track from your injury claim. We can help with both.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">Why choose our firm</div><h2>The Insurance Company Isn't on Your Side. We Used to Work for Them.</h2></div>
+    <div class="why-grid">
+      <div class="why"><h3>Insider Strategy</h3><p>Our attorneys previously defended insurance companies. Now we use that knowledge of how adjusters evaluate claims for injured people.</p></div>
+      <div class="why"><h3>Personal Mission</h3><p>We handle every case as if it were our own family's, with direct communication from your legal team.</p></div>
+      <div class="why"><h3>A Full Team Behind You</h3><p>Attorneys, paralegals and case managers with 50+ years of combined experience.</p></div>
+    </div>
+    <div class="founder">
+      <div class="photo"><!-- REPLACE src with Josh's headshot URL from your Media Library --><img src="" alt="Joshua J. Zokaeem, founder of The Capital Law Firm" loading="lazy"></div>
+      <div>
+        <div class="eyebrow">Founder</div>
+        <h3 style="font-size:1.5rem">Joshua J. Zokaeem</h3>
+        <p style="color:var(--muted)">Josh founded The Capital Law Firm after working at two litigation firms in Beverly Hills and Los Angeles, where he focused on personal injury and business litigation. A graduate of UCLA and Southwestern Law School, he leads the firm from Los Angeles and represents injured clients across California, treating every case as if it were his own family's.</p>
+        <a class="btn btn-navy" style="margin-top:14px" href="tel:+12136991838">Talk to our team today</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="types">
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">What happens when you call</div><h2>One Call. We Take It From There.</h2></div>
+    <div class="steps">
+      <div class="step"><h3>Free Case Review</h3><p>Tell us what happened, 24/7. No cost, no obligation. If you don't need a lawyer, we'll tell you.</p></div>
+      <div class="step"><h3>We Handle the Insurers</h3><p>We notify the insurance companies, take over communication, gather evidence and help connect you with medical care.</p></div>
+      <div class="step"><h3>You Focus on Recovery</h3><p>We document your damages, negotiate for full value, and prepare for trial if the insurer won't be fair.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">FAQ</div><h2>Answers for California Drivers</h2></div>
+    <div class="faq-cols">
+      <details open><summary>Do I need a car accident and injury lawyer?</summary><p>Not every crash needs a lawyer, but if you were hurt, the insurer's offer may not cover your full damages. A free consultation tells you where you stand at no cost.</p></details>
+      <details><summary>How do I report an accident to GEICO or my insurance company?</summary><p>To report an accident or file a claim, contact your insurer directly through its official website, app or phone line, as your policy requires. The Capital Law Firm is a law firm and is not affiliated with GEICO or any insurer. If you were injured and another driver was at fault, call us before giving a recorded statement to the other driver's insurance company.</p></details>
+      <details><summary>Someone with Progressive insurance hit me. What happens next?</summary><p>In California, an injury claim is usually made against the at-fault driver, and that driver's insurer typically handles the claim up to the policy limits. Before you give a recorded statement or accept an offer, get a free case review.</p></details>
+      <details><summary>Where can I find a car accident doctor near me?</summary><p>For emergencies, call 911 or go to the ER. Otherwise, we can help connect you with providers who treat car accident injuries in your area. We are a law firm, not a medical provider.</p></details>
+      <details><summary>What should I do after a car accident that's not my fault?</summary><p>Get medical care, take photos, keep records, and be careful with recorded statements. California's comparative fault rules may still allow recovery even if the insurer says you share some blame.</p></details>
+      <details><summary>I got hit by a car while crossing the street. Do I need a lawyer?</summary><p>Pedestrian injuries are often serious, and more than one policy may apply. A free review can help you understand your options before you talk to the driver's insurer.</p></details>
+      <details><summary>I was rear-ended and my neck hurts. What should I do?</summary><p>See a doctor promptly, keep your records, and talk to a lawyer before giving a recorded statement. Whiplash symptoms can develop over days.</p></details>
+      <details><summary>Is chest pain after a car accident part of my claim?</summary><p>Chest pain should be checked by a doctor right away. If the other driver caused the crash, related medical bills are generally part of the claim.</p></details>
+      <details><summary>The insurance company already offered me a settlement. Should I take it?</summary><p>Have it reviewed first. Once you sign a release, you usually can't reopen your claim, even if your injuries get worse.</p></details>
+      <details><summary>How long do I have to file a claim in California?</summary><p>Generally two years from the accident for an injury lawsuit. Claims against a city, county or transit agency usually must be filed within six months.</p></details>
+      <details><summary>What if the driver was uninsured or fled the scene?</summary><p>Your own uninsured or underinsured motorist coverage may apply.</p></details>
+      <details><summary>Can a passenger make a claim?</summary><p>Usually yes, and potentially against more than one policy.</p></details>
+      <details><summary>Is a crash lawyer different from an auto accident attorney?</summary><p>These terms generally describe the same type of attorney: a personal injury lawyer who handles car accident claims.</p></details>
+      <details><summary>What is a whiplash or soft-tissue settlement worth?</summary><p>There's no flat number. Value depends on your treatment, how long symptoms last, and how the injury affects your work and daily life.</p></details>
+      <details><summary>Does a drunk driver change my case?</summary><p>It can strengthen your claim and may support punitive damages. In some cases, a business that over-served the driver may also be responsible.</p></details>
+      <details><summary>What is a claim for damage, injury or death form?</summary><p>It's the form used for claims against public entities like cities, counties or transit agencies. These claims generally must be filed within six months.</p></details>
+      <details><summary>What should I look for in a car accident law firm?</summary><p>Documented results, trial readiness, clear communication, and experience with the type of crash you were in.</p></details>
+      <details><summary>How much does a car accident lawyer cost?</summary><p>Nothing upfront. Consultations are free, and our fee is contingent on a recovery. You may be responsible for case costs as set out in the written fee agreement.</p></details>
+    </div>
+    
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final">
+  <div class="wrap">
+    <h2>Ready to Discuss Your Case?</h2>
+    <p>One free call can tell you what your claim may involve, what to say (and not say) to the insurance company, and how to get the medical care you need.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a class="btn btn-green" href="tel:+12136991838">📞 Call (213) 699-1838</a>
+      <a class="btn btn-ghost" href="#form">Get My Free Case Review →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>The Capital Law Firm, P.C.</b> · 6420 Wilshire Blvd, 18th Floor, Los Angeles, CA 90048 · (213) 699-1838 · Available 24/7</p>
+    <p><b>Attorney Advertising.</b> This website is an advertisement under the rules of the State Bar of California. Responsible attorney: Joshua J. Zokaeem, The Capital Law Firm, P.C. This site is for general information only and is not legal advice. Contacting us does not create an attorney-client relationship.</p>
+    <p>The Capital Law Firm is not affiliated with, endorsed by, or sponsored by any insurance company named on this page. Insurer names are used only to identify companies involved in our clients' claims.</p>
+    <p>The Capital Law Firm is a law firm, not a medical provider, and does not provide medical advice. In an emergency, call 911.</p>
+    <p>No fee unless we win. Clients may be responsible for case costs as set out in the written fee agreement. *Recovery figures include aggregate recoveries across case types (property damage, medical payments, bodily injury, workers' compensation), co-counsel matters and results from attorneys' prior firms. Past results do not guarantee future outcomes. Testimonials reflect individual experiences.</p>
+    <p>Privacy Policy · Terms · Disclaimer · © 2026 The Capital Law Firm. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn btn-green" href="tel:+12136991838">📞 Call Now</a>
+  <a class="btn btn-ghost" href="#form">📝 Free Review</a>
+</div>
+</div>
+<!-- ===== end Car Accidents LP ===== -->
