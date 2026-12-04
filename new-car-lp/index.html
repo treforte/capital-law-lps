@@ -213,7 +213,26 @@
 #cf-lp .re-link{display:inline-block;margin-top:10px;font-weight:700;font-size:.88rem;color:var(--navy);border-bottom:2px solid var(--tan)}
 #cf-lp .mini-chips a{font-size:.82rem;font-weight:700;color:var(--navy);background:var(--tan);padding:5px 12px;border-radius:999px}
 @media (max-width:960px){#cf-lp .re-grid{grid-template-columns:1fr;gap:28px}#cf-lp .re-myths{grid-template-columns:1fr}}
-@media (max-width:520px){#cf-lp .re-cta .btn{width:100%}#cf-lp .re-road{padding:16px}#cf-lp .re-road .cap i{display:none}}
+#cf-lp .re-svgwrap{overflow:hidden;border-radius:10px}
+@media (max-width:520px){
+  #cf-lp .rearend h2{font-size:1.7rem}
+  #cf-lp .rearend .lede{font-size:1rem}
+  #cf-lp .re-chips{gap:6px;margin:14px 0 18px}
+  #cf-lp .re-chips span{font-size:.8rem;padding:5px 10px}
+  #cf-lp .re-cta{gap:10px}
+  #cf-lp .re-cta .btn{width:100%}
+  #cf-lp .re-road{padding:16px 14px}
+  #cf-lp .re-road .cap{font-size:.68rem;margin-bottom:6px}
+  #cf-lp .re-road .cap i{display:none}
+  #cf-lp .re-svgwrap svg{width:154%;max-width:none;margin-left:-54%}
+  #cf-lp .re-law{font-size:.86rem;margin-top:12px}
+  #cf-lp .re-myths{gap:10px;margin-top:24px}
+  #cf-lp .re-myth{padding:16px}
+  #cf-lp .re-myth h3{font-size:1rem}
+}
+@media (max-width:400px){
+  #cf-lp .sticky .btn{padding:14px 10px;font-size:.92rem;white-space:nowrap}
+}
 html{scroll-behavior:smooth}
 body{overflow-x:clip}
 </style>
@@ -250,7 +269,7 @@ body{overflow-x:clip}
         <blockquote>"I was rear ended in an Uber on the way to work. They got me situated quickly with very good doctors."</blockquote>
         <figcaption><b>Justin G.</b> · Google review<span>Testimonials reflect individual experiences and do not guarantee any outcome.</span></figcaption>
       </figure>
-      <div class="mini-chips"><a href="#rear-end">🚗 Rear-ended? Start here</a><span>🇲🇽 Hablamos Español</span><span>🚗 We come to you</span><span>🔒 Confidential</span></div>
+      <div class="mini-chips"><a href="#rear-end">🚦 Rear-ended? Start here</a><span>🇲🇽 Hablamos Español</span><span>🚗 We come to you</span><span>🔒 Confidential</span></div>
       <div class="hero-ctas">
         <a class="btn btn-green" href="tel:+12136991838">📞 Call (213) 699-1838</a>
         <a class="btn btn-ghost" href="#form">Get My Free Case Review →</a>
@@ -390,7 +409,7 @@ body{overflow-x:clip}
 
       <div class="re-road" role="img" aria-label="Illustration: a car stopped at a light is hit from behind. The driver behind is usually at fault.">
         <div class="cap"><span>How it usually plays out</span><i>CA Vehicle Code § 21703</i></div>
-        <svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <div class="re-svgwrap"><svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <rect x="0" y="40" width="560" height="110" rx="10" fill="#0B1626"/>
           <line x1="0" y1="48" x2="560" y2="48" stroke="#C6A374" stroke-width="3" opacity=".55"/>
           <line x1="0" y1="142" x2="560" y2="142" stroke="#C6A374" stroke-width="3" opacity=".55"/>
@@ -419,7 +438,7 @@ body{overflow-x:clip}
           <g class="re-burst" fill="#E7D6BC">
             <path d="M352 70 l5 14 14 -6 -8 13 14 6 -15 3 4 15 -12 -9 -8 13 -2 -15 -15 2 11 -10 -10 -11 15 2z" opacity=".9"/>
           </g>
-        </svg>
+        </svg></div>
         <p class="re-law"><b>The rule:</b> a driver may not follow another vehicle more closely than is reasonable and prudent. If you were hit from behind, that rule is usually where your claim starts.</p>
       </div>
     </div>
