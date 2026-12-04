@@ -182,6 +182,38 @@
 }
 @media (min-width:961px) and (max-width:1199px){#cf-lp .hero-quote{padding:12px 16px}#cf-lp .hero-quote blockquote{font-size:.98rem}#cf-lp .hq-stars{font-size:.8rem;margin-bottom:2px}#cf-lp .hero-quote figcaption{margin-top:6px}#cf-lp .hero .checks{gap:12px}#cf-lp .hero .checks li{font-size:1.02rem}}
 @media (min-width:961px) and (max-width:1079px){#cf-lp .hero-quote{display:none}}
+/* ---- Rear-end feature ---- */
+#cf-lp .rearend{background:#fff}
+#cf-lp .re-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+#cf-lp .rearend h2 em{font-style:italic;color:var(--tan)}
+#cf-lp .re-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+#cf-lp .re-chips span{font-size:.86rem;font-weight:600;color:var(--navy);background:var(--cream);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+#cf-lp .re-road{background:radial-gradient(ellipse at top,#1E3557 0%,var(--navy) 70%);border-radius:18px;padding:22px 22px 20px;box-shadow:var(--shadow);color:#fff}
+#cf-lp .re-road svg{display:block;width:100%;height:auto}
+#cf-lp .re-road .cap{display:flex;justify-content:space-between;gap:12px;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--tan-2);margin-bottom:10px}
+#cf-lp .re-road .cap i{font-style:normal;color:#8C9AAD}
+#cf-lp .re-rear{animation:cfReRoll 5.5s cubic-bezier(.45,0,.2,1) infinite}
+#cf-lp .re-front{animation:cfReBump 5.5s ease-out infinite}
+#cf-lp .re-burst{opacity:0;animation:cfReBurst 5.5s ease-out infinite;transform-origin:352px 92px}
+#cf-lp .re-badge{opacity:0;animation:cfReBadge 5.5s ease-out infinite}
+@keyframes cfReRoll{0%{transform:translateX(-150px)}38%{transform:translateX(0)}42%{transform:translateX(-8px)}100%{transform:translateX(-8px)}}
+@keyframes cfReBump{0%,38%{transform:translateX(0)}44%{transform:translateX(14px)}100%{transform:translateX(14px)}}
+@keyframes cfReBurst{0%,36%{opacity:0;transform:scale(.4)}40%{opacity:1;transform:scale(1.1)}55%{opacity:0;transform:scale(1.4)}100%{opacity:0}}
+@keyframes cfReBadge{0%,44%{opacity:0}52%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#cf-lp .re-rear,#cf-lp .re-front,#cf-lp .re-burst,#cf-lp .re-badge{animation:none}#cf-lp .re-rear{transform:translateX(-8px)}#cf-lp .re-front{transform:translateX(14px)}#cf-lp .re-badge{opacity:1}}
+#cf-lp .re-law{margin-top:16px;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;font-size:.9rem;color:#C9D3E0}
+#cf-lp .re-law b{color:#fff}
+#cf-lp .re-myths{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+#cf-lp .re-myth{border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;background:#fff}
+#cf-lp .re-myth .says{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+#cf-lp .re-myth h3{font-size:1.05rem;margin:4px 0 8px}
+#cf-lp .re-myth p{font-size:.9rem;color:var(--muted)}
+#cf-lp .re-myth p b{color:var(--navy)}
+#cf-lp .re-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+#cf-lp .re-link{display:inline-block;margin-top:10px;font-weight:700;font-size:.88rem;color:var(--navy);border-bottom:2px solid var(--tan)}
+#cf-lp .mini-chips a{font-size:.82rem;font-weight:700;color:var(--navy);background:var(--tan);padding:5px 12px;border-radius:999px}
+@media (max-width:960px){#cf-lp .re-grid{grid-template-columns:1fr;gap:28px}#cf-lp .re-myths{grid-template-columns:1fr}}
+@media (max-width:520px){#cf-lp .re-cta .btn{width:100%}#cf-lp .re-road{padding:16px}#cf-lp .re-road .cap i{display:none}}
 html{scroll-behavior:smooth}
 body{overflow-x:clip}
 </style>
@@ -218,7 +250,7 @@ body{overflow-x:clip}
         <blockquote>"I was rear ended in an Uber on the way to work. They got me situated quickly with very good doctors."</blockquote>
         <figcaption><b>Justin G.</b> · Google review<span>Testimonials reflect individual experiences and do not guarantee any outcome.</span></figcaption>
       </figure>
-      <div class="mini-chips"><span>🇲🇽 Hablamos Español</span><span>🚗 We come to you</span><span>🔒 Confidential</span></div>
+      <div class="mini-chips"><a href="#rear-end">🚗 Rear-ended? Start here</a><span>🇲🇽 Hablamos Español</span><span>🚗 We come to you</span><span>🔒 Confidential</span></div>
       <div class="hero-ctas">
         <a class="btn btn-green" href="tel:+12136991838">📞 Call (213) 699-1838</a>
         <a class="btn btn-ghost" href="#form">Get My Free Case Review →</a>
@@ -334,6 +366,68 @@ body{overflow-x:clip}
       <a class="route" href="#reported"><div class="ic">📋</div><b>I already reported the accident to my insurance</b><span>GEICO, Progressive, State Farm or another carrier</span><i>What happens next →</i></a>
       <a class="route" href="#risks"><div class="ic">📞</div><b>The other driver's insurance called me</b><span>Or sent an offer, or asked for a recorded statement</span><i>Read this first →</i></a>
       <a class="route" href="#types"><div class="ic">🚶</div><b>I was hit by a car while crossing the street</b><span>Pedestrian, passenger, rideshare or rear-end crash</span><i>Your options →</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REAR-END FEATURE ============ -->
+<section class="rearend" id="rear-end">
+  <div class="wrap">
+    <div class="re-grid">
+      <div>
+        <div class="eyebrow">Rear-end collision lawyers</div>
+        <h2>Rear-Ended? Fault Usually Points to <em>the Driver Behind You.</em></h2>
+        <p class="lede">California drivers must leave enough room to stop safely. When someone slams into the back of your car, the law generally looks at them first. That does not stop their insurance company from trying to pay you as little as possible.</p>
+        <div class="re-chips">
+          <span>🚦 Stopped at a red light</span><span>🚗 Stopped in traffic</span><span>🦴 Neck or back pain days later</span><span>🚚 Hit by a truck or work van</span><span>💥 Car totaled</span>
+        </div>
+        <div class="re-cta">
+          <a class="btn btn-green" href="tel:+12136991838">📞 Call (213) 699-1838</a>
+          <a class="btn btn-navy" href="#form">Free Case Review →</a>
+        </div>
+        <p class="note" style="margin-top:12px">Every crash is different. Fault depends on the facts, including sudden lane changes, brake light failures or a car reversing.</p>
+      </div>
+
+      <div class="re-road" role="img" aria-label="Illustration: a car stopped at a light is hit from behind. The driver behind is usually at fault.">
+        <div class="cap"><span>How it usually plays out</span><i>CA Vehicle Code § 21703</i></div>
+        <svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="0" y="40" width="560" height="110" rx="10" fill="#0B1626"/>
+          <line x1="0" y1="48" x2="560" y2="48" stroke="#C6A374" stroke-width="3" opacity=".55"/>
+          <line x1="0" y1="142" x2="560" y2="142" stroke="#C6A374" stroke-width="3" opacity=".55"/>
+          <line x1="0" y1="95" x2="560" y2="95" stroke="#fff" stroke-width="3" stroke-dasharray="22 18" opacity=".18"/>
+          <rect x="498" y="40" width="10" height="110" fill="#fff" opacity=".85"/>
+          <g transform="translate(522 18)"><rect width="22" height="54" rx="6" fill="#1E3557" stroke="#2A456B"/><circle cx="11" cy="13" r="6" fill="#E0503A"/><circle cx="11" cy="27" r="6" fill="#3A3F2A"/><circle cx="11" cy="41" r="6" fill="#2A3A2C"/></g>
+          <g class="re-front">
+            <g transform="translate(356 66)">
+              <rect width="120" height="54" rx="14" fill="#C6A374"/>
+              <rect x="74" y="8" width="26" height="38" rx="6" fill="#0E1B2E" opacity=".55"/>
+              <rect x="14" y="10" width="20" height="34" rx="5" fill="#0E1B2E" opacity=".35"/>
+              <rect x="-2" y="10" width="5" height="10" rx="2" fill="#E0503A"/><rect x="-2" y="34" width="5" height="10" rx="2" fill="#E0503A"/>
+            </g>
+            <text x="416" y="176" text-anchor="middle" fill="#E7D6BC" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">YOU · stopped</text>
+          </g>
+          <g class="re-rear">
+            <g transform="translate(228 66)">
+              <rect width="120" height="54" rx="14" fill="#5B6675"/>
+              <rect x="74" y="8" width="26" height="38" rx="6" fill="#0E1B2E" opacity=".55"/>
+              <rect x="14" y="10" width="20" height="34" rx="5" fill="#0E1B2E" opacity=".35"/>
+              <rect x="116" y="10" width="5" height="10" rx="2" fill="#FFF3C4"/><rect x="116" y="34" width="5" height="10" rx="2" fill="#FFF3C4"/>
+            </g>
+            <text x="288" y="176" text-anchor="middle" fill="#C9D3E0" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Driver behind</text>
+            <g class="re-badge"><rect x="226" y="10" width="124" height="28" rx="14" fill="#B4412F"/><text x="288" y="29" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800">USUALLY AT FAULT</text></g>
+          </g>
+          <g class="re-burst" fill="#E7D6BC">
+            <path d="M352 70 l5 14 14 -6 -8 13 14 6 -15 3 4 15 -12 -9 -8 13 -2 -15 -15 2 11 -10 -10 -11 15 2z" opacity=".9"/>
+          </g>
+        </svg>
+        <p class="re-law"><b>The rule:</b> a driver may not follow another vehicle more closely than is reasonable and prudent. If you were hit from behind, that rule is usually where your claim starts.</p>
+      </div>
+    </div>
+
+    <div class="re-myths">
+      <div class="re-myth"><span class="says">Their adjuster says</span><h3>"It was low impact. You can't be that hurt."</h3><p><b>Reality:</b> whiplash and back injuries often show up hours or days later, even when the bumper looks fine. Get checked and keep your records.</p></div>
+      <div class="re-myth"><span class="says">Their adjuster says</span><h3>"You stopped too suddenly."</h3><p><b>Reality:</b> blaming the front driver is a common tactic to cut what they pay. Do not agree to a recorded statement until you talk to a lawyer.</p></div>
+      <div class="re-myth"><span class="says">Their adjuster says</span><h3>"Your neck pain is from something else."</h3><p><b>Reality:</b> insurers often point to old injuries. Prompt treatment and an organized medical record help connect your pain to the crash.</p></div>
     </div>
   </div>
 </section>
@@ -477,7 +571,7 @@ body{overflow-x:clip}
       <h2>What Type of Crash Were You In?</h2>
     </div>
     <div class="type-grid">
-      <div class="type"><h3>Rear-Ended Accidents</h3><p>Rear-ended and your neck hurts? Whiplash and soft-tissue injuries can appear days later. We document them properly.</p></div>
+      <div class="type"><h3>Rear-Ended Accidents</h3><p>Rear-ended and your neck hurts? Whiplash and soft-tissue injuries can appear days later. We document them properly.</p><a class="re-link" href="#rear-end">Why fault usually points behind you →</a></div>
       <div class="type"><h3>Hit by a Car While Crossing the Street</h3><p>Pedestrians can suffer serious injuries even in low-speed crashes. We pursue every available policy.</p></div>
       <div class="type"><h3>Other Driver at Fault</h3><p>If the other driver caused the crash and their insurer is shifting blame, we challenge it. California law may still allow recovery if you share some fault.</p></div>
       <div class="type"><h3>Hit by Another Driver</h3><p>Someone with Progressive, GEICO or any other insurer hit you? No matter who insures the at-fault driver, we deal with their adjuster so you don't have to.</p></div>
@@ -534,6 +628,8 @@ body{overflow-x:clip}
       <details><summary>Where can I find a car accident doctor near me?</summary><p>For emergencies, call 911 or go to the ER. Otherwise, we can help connect you with providers who treat car accident injuries in your area. We are a law firm, not a medical provider.</p></details>
       <details><summary>What should I do after a car accident that's not my fault?</summary><p>Get medical care, take photos, keep records, and be careful with recorded statements. California's comparative fault rules may still allow recovery even if the insurer says you share some blame.</p></details>
       <details><summary>I got hit by a car while crossing the street. Do I need a lawyer?</summary><p>Pedestrian injuries are often serious, and more than one policy may apply. A free review can help you understand your options before you talk to the driver's insurer.</p></details>
+      <details><summary>I was rear-ended. Is it automatically the other driver's fault?</summary><p>Not automatically, but usually. California requires drivers to keep a safe following distance, so the driver who hits you from behind is generally the first one the law looks at. Their insurer may still argue you stopped suddenly or that your injuries came from something else. A free review helps you respond.</p></details>
+      <details><summary>I was rear-ended by a truck or commercial vehicle. Is that different?</summary><p>It can be. Trucks and work vehicles often carry commercial insurance with higher limits, and the employer may also be responsible. These claims move fast, so talk to a lawyer early.</p></details>
       <details><summary>I was rear-ended and my neck hurts. What should I do?</summary><p>See a doctor promptly, keep your records, and talk to a lawyer before giving a recorded statement. Whiplash symptoms can develop over days.</p></details>
       <details><summary>Is chest pain after a car accident part of my claim?</summary><p>Chest pain should be checked by a doctor right away. If the other driver caused the crash, related medical bills are generally part of the claim.</p></details>
       <details><summary>The insurance company already offered me a settlement. Should I take it?</summary><p>Have it reviewed first. Once you sign a release, you usually can't reopen your claim, even if your injuries get worse.</p></details>
