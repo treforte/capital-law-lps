@@ -156,6 +156,32 @@
 #cf-lp .logo-txt{font-family:Inter,system-ui,sans-serif;font-weight:400;font-size:1.22rem;line-height:1.08;letter-spacing:.01em;color:var(--navy)}
 #cf-lp .logo-txt b{font-weight:700}
 @media (max-width:520px){#cf-lp a.logo img{width:32px}#cf-lp .logo-txt{font-size:1rem}}
+
+/* ---- Desktop hero symmetry: left column spans photo top to form bottom ---- */
+@media (min-width:961px){
+  #cf-lp .hero-grid > div:first-child{align-self:stretch;display:flex;flex-direction:column;padding-top:18px}
+  #cf-lp .hero h1{font-size:clamp(2.9rem,4vw,3.7rem);line-height:1.08;margin-top:14px !important}
+  #cf-lp .hero .sub{font-size:1.24rem;margin:22px 0 26px}
+  #cf-lp .hero .checks{gap:18px;margin-bottom:0}
+  #cf-lp .hero .checks li{font-size:1.1rem;line-height:1.55}
+  #cf-lp .hero .mini-chips{margin:auto 0 24px;padding-top:28px}
+  #cf-lp .hero .hero-ctas{margin-bottom:22px}
+  #cf-lp .hero .trust-row{margin-bottom:6px}
+}
+
+/* ---- Desktop-only hero quote ---- */
+#cf-lp .hero-quote{display:none}
+@media (min-width:961px){
+  #cf-lp .hero-quote{display:block;margin:auto 0 0;padding:18px 22px;background:rgba(255,255,255,.05);border:1px solid rgba(198,163,116,.3);border-left:3px solid var(--tan);border-radius:12px;max-width:620px}
+  #cf-lp .hq-stars{color:var(--tan);letter-spacing:3px;font-size:.95rem;margin-bottom:6px}
+  #cf-lp .hero-quote blockquote{margin:0;color:#fff;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.15rem;line-height:1.45}
+  #cf-lp .hero-quote figcaption{margin-top:10px;color:#C9D3E0;font-size:.82rem}
+  #cf-lp .hero-quote figcaption b{color:#fff}
+  #cf-lp .hero-quote figcaption span{display:block;font-size:.68rem;color:#8C9AAD;margin-top:2px}
+  #cf-lp .hero .mini-chips{margin:auto 0 24px;padding-top:0}
+}
+@media (min-width:961px) and (max-width:1199px){#cf-lp .hero-quote{padding:12px 16px}#cf-lp .hero-quote blockquote{font-size:.98rem}#cf-lp .hq-stars{font-size:.8rem;margin-bottom:2px}#cf-lp .hero-quote figcaption{margin-top:6px}#cf-lp .hero .checks{gap:12px}#cf-lp .hero .checks li{font-size:1.02rem}}
+@media (min-width:961px) and (max-width:1079px){#cf-lp .hero-quote{display:none}}
 html{scroll-behavior:smooth}
 body{overflow-x:clip}
 </style>
@@ -187,6 +213,11 @@ body{overflow-x:clip}
         <li><b>Already reported it to your insurance carrier</b>&nbsp;(GEICO, Progressive, etc.)? Call us before the adjuster calls you.</li>
         <li><b>Former insurance-defense attorneys,</b>&nbsp;now using the insurers' playbook for you.</li>
       </ul>
+      <figure class="hero-quote">
+        <div class="hq-stars">★★★★★</div>
+        <blockquote>"I was rear ended in an Uber on the way to work. They got me situated quickly with very good doctors."</blockquote>
+        <figcaption><b>Justin G.</b> · Google review<span>Testimonials reflect individual experiences and do not guarantee any outcome.</span></figcaption>
+      </figure>
       <div class="mini-chips"><span>🇲🇽 Hablamos Español</span><span>🚗 We come to you</span><span>🔒 Confidential</span></div>
       <div class="hero-ctas">
         <a class="btn btn-green" href="tel:+12136991838">📞 Call (213) 699-1838</a>
